@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* High contrast mode support */
+  @media (prefers-contrast: more) {
+    :root {
+      --border-default: #000;
+      --bg-completed: #e5e5e5;
+    }
+  }
+
+  /* Smooth transitions for todo items */
+  .todo-enter {
+    animation: slideIn 0.2s ease-out;
+  }
+
+  .todo-exit {
+    animation: slideOut 0.2s ease-in forwards;
+  }
+
+  @keyframes slideIn {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideOut {
+    from {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    to {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  }
+}

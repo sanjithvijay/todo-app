@@ -1,0 +1,13 @@
+{
+  "identifier": "default",
+  "description": "Default capabilities for the main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "sql:default",
+    "sql:allow-select",
+    "sql:allow-execute",
+    "sql:allow-load",
+    "sql:allow-close"
+  ]
+}
